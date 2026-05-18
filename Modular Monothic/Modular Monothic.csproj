@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Modular_Monothic</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BoldReports.AspNet.Core" Version="11.1.12" />
+    <PackageReference Include="BoldReports.Net.Core" Version="11.1.12" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BuildingBlocks\BuildingBlocks.csproj" />
+    <ProjectReference Include="..\ModularLLaptop\ModularLLaptop.csproj" />
+    <ProjectReference Include="..\ModularProduct\ModularProduct.csproj" />
+    <ProjectReference Include="..\UnityGame\UnityGame.csproj" />
+  </ItemGroup>
+
+</Project>

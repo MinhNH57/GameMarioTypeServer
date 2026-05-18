@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Modular Monothic\\Modular Monothic.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ModularProduct\\ModularProduct.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BuildingBlocks\\BuildingBlocks.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

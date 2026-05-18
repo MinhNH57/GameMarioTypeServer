@@ -1,0 +1,106 @@
+[
+  {
+    "ContainingType": "Modular_Monothic.Controllers.LaptopController",
+    "Method": "GetAll",
+    "RelativePath": "api/Laptop/Laptop",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Modular_Monothic.Controllers.ProductsController",
+    "Method": "Get",
+    "RelativePath": "api/Products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Modular_Monothic.Controllers.PlayerUnityController",
+    "Method": "AddNewPlayer",
+    "RelativePath": "Unity/AddPlayer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newPlayer",
+        "Type": "UnityGame.Model.GamePlayer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Modular_Monothic.Controllers.PlayerUnityController",
+    "Method": "DeletePlayer",
+    "RelativePath": "Unity/DeletePlayer",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Modular_Monothic.Controllers.PlayerUnityController",
+    "Method": "GetPlayer",
+    "RelativePath": "Unity/GetPlayerId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Modular_Monothic.Controllers.PlayerUnityController",
+    "Method": "GetAllPlayer",
+    "RelativePath": "Unity/Player",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[UnityGame.Model.GamePlayer, UnityGame, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Modular_Monothic.Controllers.PlayerUnityController",
+    "Method": "UpdatePlayer",
+    "RelativePath": "Unity/UpdatePlayer",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updatePlayer",
+        "Type": "UnityGame.Model.GamePlayer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

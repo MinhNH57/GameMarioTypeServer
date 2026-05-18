@@ -1,0 +1,12 @@
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\bin\Debug\net8.0\ModularProduct.deps.json
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\bin\Debug\net8.0\ModularProduct.dll
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\bin\Debug\net8.0\ModularProduct.pdb
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ModularProduct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ModularProduct.AssemblyInfoInputs.cache
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ModularProduct.AssemblyInfo.cs
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ModularProduct.csproj.CoreCompileInputs.cache
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ModularProduct.dll
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\refint\ModularProduct.dll
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ModularProduct.pdb
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ref\ModularProduct.dll
+C:\Users\minh\OneDrive\Desktop\Modular Monothic\ModularProduct\obj\Debug\net8.0\ModularProduct.csproj.AssemblyReference.cache

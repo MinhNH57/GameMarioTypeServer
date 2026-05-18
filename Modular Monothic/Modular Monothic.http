@@ -1,0 +1,6 @@
+@Modular_Monothic_HostAddress = http://localhost:5056
+
+GET {{Modular_Monothic_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
